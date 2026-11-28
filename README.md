@@ -1,5 +1,6 @@
 
 <div align="center">
+<img src="./SecuraAI.png" alt="SecuraAI Project Banner" width="100%">
 
 # SecuraAI
 
