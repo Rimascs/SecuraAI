@@ -1,4 +1,31 @@
 
+<div align="center">
+
+<img src="SecuraAI.png" alt="SecuraAI Banner" width="100%">
+
+# SecuraAI
+
+### AI-Powered Predictive Cyber Defense
+
+**Machine Learning · Cybersecurity · Secure Web Development**
+
+![Python](https://img.shields.io/badge/Python-0B192B?style=for-the-badge&logo=python&logoColor=5EEAD4)
+![PHP](https://img.shields.io/badge/PHP-0B192B?style=for-the-badge&logo=php&logoColor=5EEAD4)
+![MySQL](https://img.shields.io/badge/MySQL-0B192B?style=for-the-badge&logo=mysql&logoColor=5EEAD4)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-0B192B?style=for-the-badge&logo=scikitlearn&logoColor=5EEAD4)
+![Chart.js](https://img.shields.io/badge/Chart.js-0B192B?style=for-the-badge&logo=chartdotjs&logoColor=5EEAD4)
+
+![Project](https://img.shields.io/badge/Project-Graduation-0D9488)
+![Year](https://img.shields.io/badge/Year-2026-0B192B)
+![Status](https://img.shields.io/badge/Status-Academic_Prototype-0B192B)
+
+[Professional Portfolio](https://rimas-alqahtani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rimascs/)
+
+</div>
+
+---
+
+
 ## Project Overview
 
 SecuraAI is an AI-powered intrusion detection prototype developed as a Computer Science graduation project at King Khalid University, Cybersecurity Track.
