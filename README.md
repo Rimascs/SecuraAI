@@ -447,6 +447,64 @@ Selected system screenshots, technical explanations, and interactive model compa
 
 [View Project Showcase](https://rimas-alqahtani.vercel.app/#work)
 
+## Application Screenshots
+
+The following screenshots demonstrate SecuraAI's user interface, machine learning analysis, administrative features, and automated reporting capabilities.
+
+All screenshots were captured in a local testing environment using demonstration accounts and the UNSW-NB15 dataset.
+
+### 1. Home Page
+
+![SecuraAI Home Page](screenshots/01-home.png)
+
+### 2. User Authentication
+
+![Login Interface](screenshots/02-login.png)
+
+### 3. Dataset Upload and Analysis Dashboard
+
+![Analysis Dashboard](screenshots/03-dashboard.png)
+
+### 4. Machine Learning Model Performance
+
+Comparison of Decision Tree, Random Forest, and Logistic Regression using Accuracy, Precision, Recall, and F1-score.
+
+![Model Performance Metrics](screenshots/04-model-performance.png)
+
+#### Performance Visualization and Comparison Table
+
+![Model Performance Chart](screenshots/14-model-performance.png)
+
+#### Confusion Matrices
+
+![Confusion Matrices](screenshots/24-model-performance.png)
+
+### 5. Network Traffic Classification
+
+Binary classification results and attack-category breakdown based on the dataset labels.
+
+![Traffic Classification Results](screenshots/34-model-performance.png)
+
+#### Interactive Traffic Visualizations
+
+![Traffic Distribution Charts](screenshots/44-model-performance.png)
+
+### 6. Administrator Dashboard
+
+![Administrator Dashboard](screenshots/05-admin-dashboard.png)
+
+### 7. User Management
+
+![User Management Interface](screenshots/06-user-management.png)
+
+### 8. Automated PDF Report
+
+![Generated ML Analysis Report](screenshots/07-pdf-report.png)
+
+> **Note:** SecuraAI is an academic prototype. The screenshots demonstrate offline analysis in a controlled local environment. The displayed metrics represent a specific validation run and may differ from the original academic experiment results.
+
+---
+
 ## Scope and Limitations
 
 - Developed as an academic proof of concept.
