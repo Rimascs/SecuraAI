@@ -369,6 +369,14 @@ php Admin/setup_admin.php
 
 Follow the prompts to create the initial administrator account and securely store the generated password.
 
+### Local Password Recovery
+
+For existing installations, select the intended database in phpMyAdmin and import `migrations/password_recovery.sql` once. Fresh installations include the table in `schema.sql`.
+
+A trusted local operator must independently verify the account owner's identity, then run `php Admin/issue_recovery_code.php` from the project directory and privately deliver the generated code. The code expires after 15 minutes, replaces any previous code, and is consumed on successful reset. No email service is configured. The user enters their email and code through Forgot Password. Existing user sessions are rejected after a password change at protected dashboard/API entry points.
+
+This operator-assisted workflow is for controlled local use, not public deployment.
+
 Administrator creation is intended to run through the command line rather than a public web endpoint.
 
 ### 7. Configure the Analysis Environment
@@ -517,7 +525,7 @@ Binary classification results and attack-category breakdown based on the dataset
 - PDF report export is included in the prepared application version.
 - Model training time depends on dataset size and system resources.
 - Complete security and regression testing is pending.
-- The password recovery feature remains a demonstration-only implementation and is not suitable for real accounts or public deployment.
+- Password recovery uses a local operator-issued random, expiring, single-use code. No automatic email delivery is configured; production identity verification and abuse prevention remain out of scope.
 - The application must be used only in an isolated, controlled development environment.
 
 ## Future Improvements
@@ -525,7 +533,7 @@ Binary classification results and attack-category breakdown based on the dataset
 - Real-time network traffic monitoring.
 - Broader dataset validation.
 - Multi-class attack classification evaluation.
-- Production-grade password recovery and email verification.
+- Automated email delivery and production-grade account recovery and abuse prevention.
 - Expanded security testing.
 - Improved scalability and deployment architecture.
 - Enhanced report generation.

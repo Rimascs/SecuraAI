@@ -50,7 +50,7 @@ $currentPage = 'faq';
                     </div>
                     <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out;">
                         <div style="padding: 0 1.5rem 1.5rem; color: var(--text-secondary); line-height: 1.6;">
-                            <p>SecuraAI is an AI-powered Intrusion Detection System that uses machine learning algorithms to analyze network traffic datasets offline and classify them as Normal traffic or various types of attacks (DoS, Probe, Exploits).</p>
+                            <p>SecuraAI is an AI-powered Intrusion Detection System that uses machine learning algorithms to analyze network traffic datasets offline and classify traffic as Normal or Attack and summarize dataset attack labels (DoS, Probe, Exploits).</p>
                         </div>
                     </div>
                 </div>
@@ -80,7 +80,7 @@ $currentPage = 'faq';
                     </div>
                     <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out;">
                         <div style="padding: 0 1.5rem 1.5rem; color: var(--text-secondary); line-height: 1.6;">
-                            <p>The system can classify network traffic into:</p>
+                            <p>The system performs binary classification (Normal or Attack) and summarizes predicted attack rows by their existing dataset labels:</p>
                             <ul style="margin: 1rem 0; padding-left: 1.5rem;">
                                 <li><strong>Normal:</strong> Legitimate network traffic</li>
                                 <li><strong>DoS Attack:</strong> Denial of Service attacks</li>
@@ -98,7 +98,7 @@ $currentPage = 'faq';
                     </div>
                     <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out;">
                         <div style="padding: 0 1.5rem 1.5rem; color: var(--text-secondary); line-height: 1.6;">
-                            <p>The system supports common dataset formats including CSV, JSON, and Excel files. Make sure your dataset contains network traffic features in a structured format.</p>
+                            <p>The system supports CSV files containing the expected network traffic features.</p>
                         </div>
                     </div>
                 </div>
@@ -171,7 +171,7 @@ $currentPage = 'faq';
                     </div>
                     <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out;">
                         <div style="padding: 0 1.5rem 1.5rem; color: var(--text-secondary); line-height: 1.6;">
-                            <p>Yes, we take data security seriously. Your datasets are processed securely, and we follow best practices for data privacy and protection. All data processing is done offline, and sensitive information is handled with care.</p>
+                            <p>Datasets are processed locally in the academic prototype, with file validation and temporary file cleanup. Do not upload confidential data or use the prototype as a production service.</p>
                         </div>
                     </div>
                 </div>

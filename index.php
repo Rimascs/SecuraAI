@@ -25,11 +25,11 @@ $currentPage = 'home';
                 <div class="hero-badge">
                     <span class="btn btn-secondary" style="pointer-events: none; border-radius: 999px;">
                         <i class="fas fa-sparkles"></i>
-                        Trusted by enterprise SOC teams
+                        Academic Cybersecurity Project
                     </span>
                 </div>
                 <h1 class="hero-title">AI-Powered Intrusion Detection System</h1>
-                <p class="hero-subtitle">Fuse predictive analytics with live telemetry to detect, classify, and neutralize sophisticated attacks before they impact uptime.</p>
+                <p class="hero-subtitle">Analyze uploaded network traffic datasets offline using machine learning to identify potential intrusions and compare model performance.</p>
               
          
           
@@ -58,7 +58,7 @@ $currentPage = 'home';
                         <i class="fas fa-chart-line"></i>
                     </div>
                     <h3>Offline Analysis</h3>
-                    <p>Process network traffic datasets offline and get instant classification results with detailed performance metrics.</p>
+                    <p>Process network traffic datasets offline and generate classification results with detailed performance metrics.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">

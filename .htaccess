@@ -1,0 +1,5 @@
+Options -Indexes
+<FilesMatch "(?i)(^\.env|^\.git|\.(sql|csv|ipynb|py|log|zip|bak|ini|pdf|md|txt)$)">
+    Require all denied
+</FilesMatch>
+RedirectMatch 403 "(?i)/\.git(?:/|$)"

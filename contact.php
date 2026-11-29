@@ -174,7 +174,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </h2>
 
             <p class="form-subtitle">
-                Securely transmit your request. A confirmation email will include your encrypted case number.
+                Submit a message for review by the local administrator. No automatic confirmation email is sent.
             </p>
 
             <?php if ($success): ?>

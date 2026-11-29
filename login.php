@@ -11,7 +11,10 @@ if (isset($_GET['reset']) && $_GET['reset'] === '1') {
     $success = 'Your password has been reset. You can log in with your new password.';
 }
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+$_SESSION['user_login_csrf'] ??= bin2hex(random_bytes(32));
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && (!is_string($_POST['csrf_token'] ?? null) || !hash_equals($_SESSION['user_login_csrf'], $_POST['csrf_token']))) {
+    http_response_code(403); $error = 'Invalid request. Reload and try again.';
+} elseif ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     $email = is_string($_POST['email'] ?? null)
         ? trim($_POST['email'])
@@ -61,6 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     $_SESSION['email'] = $user['email'];
                     $_SESSION['full_name'] = $user['full_name'] ?? $user['username'];
                     $_SESSION['logged_in'] = true;
+                    $_SESSION['user_auth_fingerprint'] = hash('sha256', $user['password']);
 
                     $success = 'Login successful! Redirecting...';
 
@@ -85,7 +89,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 // Redirect if already logged in.
-if (isset($_SESSION['logged_in']) && $_SESSION['logged_in']) {
+require_once __DIR__ . '/includes/user_session.php';
+if (current_user_session()) {
     header("Location: dashboard.php");
     exit;
 }
@@ -127,6 +132,7 @@ if (isset($_SESSION['logged_in']) && $_SESSION['logged_in']) {
             <?php endif; ?>
 
             <form id="loginForm" method="POST" action="login.php">
+                <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars($_SESSION['user_login_csrf'], ENT_QUOTES, 'UTF-8'); ?>">
 
                 <div class="form-group">
 

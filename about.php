@@ -29,7 +29,7 @@ $currentPage = 'about';
                     </span>
                 </div>
                 <h1 class="hero-title">About SecuraAI</h1>
-                <p class="hero-subtitle">Advanced AI-powered intrusion detection system that leverages machine learning to protect networks from cyber threats. Our cutting-edge technology analyzes network traffic to identify and classify potential attacks before they cause damage.</p>
+                <p class="hero-subtitle">An academic AI-powered intrusion detection prototype that analyzes uploaded network traffic datasets offline to evaluate machine learning models.</p>
                 <div class="hero-buttons">
                     <a href="<?php echo (isset($_SESSION['logged_in']) && $_SESSION['logged_in']) ? 'dashboard.php' : 'register.php'; ?>" class="btn btn-primary">
                         <i class="fas fa-rocket"></i>
@@ -58,21 +58,21 @@ $currentPage = 'about';
                         <i class="fas fa-bullseye"></i>
                     </div>
                     <h3>Mission Statement</h3>
-                    <p>SecuraAI is a cutting-edge Intrusion Detection System that leverages artificial intelligence and machine learning to protect networks from cyber threats. Our system analyzes network traffic datasets to identify and classify potential attacks before they can cause damage.</p>
+                    <p>SecuraAI is an academic intrusion detection prototype using machine learning to analyze network traffic datasets and evaluate binary intrusion classification.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-brain"></i>
                     </div>
                     <h3>AI-Powered Intelligence</h3>
-                    <p>We use advanced machine learning algorithms to continuously learn and adapt to new threat patterns, ensuring your network stays protected against evolving cyber attacks.</p>
+                    <p>We train and compare supervised machine learning models on uploaded datasets to evaluate intrusion detection performance.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-shield-virus"></i>
                     </div>
                     <h3>Proactive Defense</h3>
-                    <p>Our predictive analytics approach identifies threats before they impact your infrastructure, enabling proactive security measures and minimizing downtime.</p>
+                    <p>Our offline analysis supports research into potential intrusion detection and model evaluation.</p>
                 </div>
             </div>
         </div>

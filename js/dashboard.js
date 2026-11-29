@@ -161,6 +161,7 @@ function runAnalysis() {
 
     const formData = new FormData();
     formData.append('dataset_file', submittedFile);
+    formData.append('csrf_token', document.querySelector('meta[name="analysis-csrf"]').content);
 
     fetch('api/run_analysis.php', {
         method: 'POST',

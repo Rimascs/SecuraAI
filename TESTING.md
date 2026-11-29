@@ -235,7 +235,7 @@ No application code changes were required in response to these observed test res
 - Automated regression testing has not been implemented.
 - Comprehensive penetration testing has not been performed.
 - Production deployment security has not been validated.
-- Password recovery remains a demonstration feature and requires a secure verification mechanism before production use.
+- At the time of these original tests, password recovery was demonstration-only. A later patch introduced operator-assisted recovery; its end-to-end database tests are not covered by these 35 cases.
 - Login rate limiting and broader abuse-prevention controls require additional evaluation.
 - Large-scale performance and concurrent request handling require further testing.
 - Model performance depends on the selected dataset and experimental configuration.

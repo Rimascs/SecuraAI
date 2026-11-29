@@ -1,7 +1,9 @@
 <?php
 session_start();
 
-if (!isset($_SESSION['logged_in']) || !$_SESSION['logged_in']) {
+require_once __DIR__ . '/includes/user_session.php';
+if (!current_user_session()) {
+    unset($_SESSION['logged_in']);
     header("Location: login.php");
     exit;
 }
@@ -9,11 +11,13 @@ if (!isset($_SESSION['logged_in']) || !$_SESSION['logged_in']) {
 $userName = $_SESSION['full_name'] ?? $_SESSION['username'] ?? 'User';
 $userEmail = $_SESSION['email'] ?? 'user@example.com';
 $currentPage = 'dashboard';
+$_SESSION['analysis_csrf'] ??= bin2hex(random_bytes(32));
 ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="analysis-csrf" content="<?php echo htmlspecialchars($_SESSION['analysis_csrf'], ENT_QUOTES, 'UTF-8'); ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard - SecuraAI</title>
     <link rel="stylesheet" href="css/style.css">
@@ -36,7 +40,7 @@ $currentPage = 'dashboard';
                             <span>Analytics Dashboard</span>
                         </div>
                         <h1 class="dashboard-title">AI-Powered Analysis</h1>
-                        <p class="hero-subtitle">Upload your dataset and get instant insights with machine learning models</p>
+                        <p class="hero-subtitle">Upload your dataset and generate insights with machine learning models</p>
                         <div class="hero-points">
                             <div class="hero-point">
                                 <i class="fas fa-check-circle"></i>

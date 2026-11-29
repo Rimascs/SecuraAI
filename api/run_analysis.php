@@ -70,13 +70,15 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 }
 
 // Verify user authentication.
-if (
-    !isset($_SESSION['logged_in']) ||
-    !$_SESSION['logged_in']
-) {
+require_once dirname(__DIR__) . '/includes/user_session.php';
+if (!current_user_session()) {
     json_response([
         'error' => 'Unauthorized.'
     ], 401);
+}
+
+if (!is_string($_POST['csrf_token'] ?? null) || !is_string($_SESSION['analysis_csrf'] ?? null) || !hash_equals($_SESSION['analysis_csrf'], $_POST['csrf_token'])) {
+    json_response(['error' => 'Invalid request.'], 403);
 }
 
 // Release the session lock during analysis.
