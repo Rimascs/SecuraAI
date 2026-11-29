@@ -18,13 +18,13 @@
 ![Project](https://img.shields.io/badge/Project-Graduation-0D9488)
 ![Year](https://img.shields.io/badge/Year-2026-0B192B)
 ![Status](https://img.shields.io/badge/Status-Academic_Prototype-0B192B)
+![Copyright](https://img.shields.io/badge/Copyright-All_Rights_Reserved-0B192B?style=flat&logo=git&logoColor=5EEAD4)
 
 [Professional Portfolio](https://rimas-alqahtani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rimascs/)
 
 </div>
 
 ---
-
 
 ## Project Overview
 
@@ -71,7 +71,7 @@ As a member of a five-person graduation project team, I contributed to:
 
 ## System Architecture
 
-```
+```text
 User Interface
       |
       v
@@ -194,7 +194,7 @@ Repository preparation includes additional security hardening and removal of sen
 
 The prepared source code follows this structure:
 
-```
+```text
 SecuraAI/
 |
 |-- Admin/
@@ -287,7 +287,7 @@ Repository access is required while the repository remains private.
 
 For a default Windows XAMPP installation, the project directory can be placed at:
 
-```
+```text
 C:\xampp\htdocs\SecuraAI
 ```
 
@@ -316,7 +316,7 @@ Start Apache and MySQL using the XAMPP Control Panel.
 
 Open phpMyAdmin:
 
-```
+```text
 http://localhost/phpmyadmin
 ```
 
@@ -330,13 +330,13 @@ The provided schema defines the required database structure without distributing
 
 Copy:
 
-```
+```text
 config/database.example.php
 ```
 
 To:
 
-```
+```text
 config/database.php
 ```
 
@@ -391,13 +391,13 @@ PHP upload limits, execution settings, and available system resources must also 
 
 Open the user interface:
 
-```
+```text
 http://localhost/SecuraAI/
 ```
 
 Open the administrative interface:
 
-```
+```text
 http://localhost/SecuraAI/Admin/
 ```
 
@@ -582,6 +582,30 @@ Publication of collaborative source code and third-party assets is subject to th
 
 No open-source license is granted for the team's original source code through this repository.
 
+---
+
+## Copyright & Intellectual Property
+
+<div align="center">
+
+![Copyright](https://img.shields.io/badge/Copyright-2026-0B192B?style=for-the-badge)
+![Rights](https://img.shields.io/badge/All_Rights-Reserved-0D9488?style=for-the-badge)
+
+**© 2026 SecuraAI Development Team. All rights reserved.**
+
+</div>
+
+> [!IMPORTANT]
+> **SecuraAI** was developed as a **Computer Science graduation project** at **King Khalid University**.
+>
+> This repository is published **solely for academic demonstration, educational reference, and professional portfolio review**.
+>
+> No part of this project may be copied, redistributed, republished, commercially used, or submitted as original work by others **without prior written permission from the copyright holders**, subject to **GitHub's Terms of Service** and applicable law.
+
+Any third-party assets, libraries, or materials included in this repository remain the property of their respective owners and are subject to their own licenses.
+
+---
+
 ## Contributor
 
 **Rimas Alqahtani**
@@ -594,6 +618,12 @@ Computer Science Graduate — Cybersecurity Track
 
 ---
 
+<div align="center">
+
 **SecuraAI · Cybersecurity Through Machine Learning**
 
 King Khalid University · 2026
+
+**© 2026 SecuraAI Development Team. All rights reserved.**
+
+</div>
