@@ -1,0 +1,48 @@
+
+# Database credentials
+/config/database.php
+.env
+.env.*
+!.env.example
+
+# Original database dump
+/predictive_ids.sql
+
+# Local datasets
+*.csv
+
+# Generated reports
+/SecuraAI-report-*.pdf
+/dataset_analysis_report.txt
+
+# Uploaded datasets and temporary files
+/uploads/*
+!/uploads/.gitignore
+!/uploads/.htaccess
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
